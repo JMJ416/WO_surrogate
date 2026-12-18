@@ -1,0 +1,65 @@
+{
+  "SEED": 42,
+  "marking_mode": false,
+  "PARAM": "TSUM2",
+  "TOLERANCE": 10.0,
+  "N_TEST": 300,
+  "NOISE_LEVELS": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "K_ENVS": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "N_DRAWS": 2000,
+  "FULL_FOLD": 4,
+  "FULL_SUFFIX": "_full",
+  "N_TEST_DROPPED": 60,
+  "DROPPED_BANDS": [
+    0,
+    11
+  ],
+  "N_CAND": 100,
+  "N_FOLDS": 4,
+  "PCSE_WORKERS": 24,
+  "BAND_LABELS": [
+    "21",
+    "10",
+    "01",
+    "12",
+    "23",
+    "34",
+    "45",
+    "56",
+    "67",
+    "78"
+  ],
+  "GROUP_LABELS": [
+    "20",
+    "03",
+    "36",
+    "68"
+  ],
+  "SIGMA": {
+    "Ant": 3.0,
+    "Mat": 3.0,
+    "Yield": 500.0,
+    "BiomANTH": 1000.0,
+    "BiomMAT": 1000.0,
+    "MaxLAI": 0.5,
+    "Transp": 30.0,
+    "CumET": 30.0
+  },
+  "ADD_NOISE": false,
+  "PCSE_SECONDS_PER_ENV": 1.6068951619305638,
+  "PCSE_MEAN_ABS_ERROR": 1.6762651390550771,
+  "TS_ZIP": "wofost_ts_tsum2_20261130_131836.zip",
+  "BAND_ZIP": "wofost_ts_tsum2_final_surrogates.zip",
+  "FULL_ZIP": "wofost_ts_tsum2_final_surrogates.zip"
+}
